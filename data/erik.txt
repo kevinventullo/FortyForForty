@@ -5,6 +5,13 @@
 # When landed, move the trick to [Landed] and add its date.
 
 [Landed]
+Ollie | 2026-11-24
+Kickflip | 2026-11-24
+Heelflip | 2026-11-24
+Nose Manual | 2026-11-24
+Crooked Grind | 2026-11-24
 50-50 Fs Shove | 2026-11-24 | EL 5050 Fs Shove.mp4
+No Comply Pole Jam Grind | 2026-11-24
+Fs 5-0 180 | 2026-11-24
 
 [Not Yet Done]
