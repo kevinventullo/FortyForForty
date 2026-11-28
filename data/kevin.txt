@@ -5,7 +5,6 @@
 # When landed, move the trick to [Landed] and add its date.
 
 [Landed]
-Fakie shove | 2026-10-10
-Fakie bigspin | 2026-10-10
+Fakie Bigspin | 2026-10-10 | KV Fakie Bigspin.mp4
 
 [Not Yet Done]
