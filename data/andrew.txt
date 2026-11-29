@@ -17,25 +17,26 @@ Switch Heel | 2026-10-10 | AT Switch Heel.mp4
 [Not Yet Done]
 Bs Flip
 Fs Flip
+Bs Heel
+Fs Heel
 Varial Flip
 Nollie 360 Shove
-Nollie bs 360 shove
+Nollie Bs 360 shove
 Fakie Varial Flip
 Fakie Heelflip
 Nollie Heelflip
 Switch Pop Shove It
 Switch Fs Pop Shove It
-Switch bs flip
-Switch bs heel
-Fs Heel
+Switch Bs Flip
+Switch Bs Heel
 Tre Flip
 Popped backside bigspin
 Popped Nollie bs bigspin
 Popped Nollie fs bigspin
-Nollie bs flip
-Nollie fs flip
-Nollie bs heel
-Nollie fs heel
+Nollie Bs Flip
+Nollie Fs Flip
+Nollie Bs Heel
+Nollie Fs Heel
 Fakie Tre Flip
 Fakie Bigspin Flip
 Fakie Fs Flip
