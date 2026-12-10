@@ -2,6 +2,7 @@
 # Not Yet Done: Trick name only
 
 [Landed]
+Nollie Tre Flip | 2026-12-09 | AT Nollie Tre Slomo.mp4
 Switch Flip | 2026-11-28 | AT Switch Flips.mp4
 Switch Fs Flip | 2026-11-28 | AT Switch Fs Flip.mp4
 Half Cab Flip | 2026-11-14 | AT Half Cab Flip Edited.mp4
@@ -46,7 +47,6 @@ Switch Varial Flip
 Switch Hardflip
 Switch Tre Flip
 Switch Inward Heel
-Nollie 360 Flip
 Nollie varial heel
 Nollie hardflip
 Nollie inward heel
