@@ -1,7 +1,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { readFile } from "node:fs/promises";
-import { parseTricks, sortTricks, formatDate, getVideoURL } from "../assets/data.mjs";
+import { skaters, parseTricks, sortTricks, formatDate, getVideoURL } from "../assets/data.mjs";
 
 test("human-edited lists support comments, blank lines, CRLF, and whitespace", () => {
   assert.deepEqual(parseTricks("\uFEFF# Tricks\r\n\r\n Half cab flip | 2026-11-14  \r\nFakie shove|2026-10-10"), [
@@ -35,26 +35,12 @@ test("dates display as recorded regardless of the host time zone", () => {
   assert.equal(formatDate("2026-01-01"), "Jan 1, 2026");
 });
 
-test("the editable files parse and preserve every trick from the original import", async () => {
-  const original = await readFile(new URL("../tricklist.txt", import.meta.url), "utf8");
-  const imported = { andrew: [], kevin: [], erik: [] };
-  let person;
-  let date;
-  for (const line of original.split(/\r?\n/).map(l => l.trim()).filter(Boolean)) {
-    if (/^(Andrew|Kevin):$/.test(line)) {
-      person = line.slice(0, -1).toLowerCase();
-    } else if (/^\d{2}\/\d{2}\/\d{2}:$/.test(line)) {
-      const [month, day, year] = line.slice(0, -1).split("/");
-      date = `20${year}-${month}-${day}`;
-    } else {
-      imported[person].push({ date, name: line });
-    }
-  }
-  for (const id of Object.keys(imported)) {
-    const current = parseTricks(await readFile(new URL(`../data/${id}.txt`, import.meta.url), "utf8"), id);
-    for (const expected of imported[id]) {
-      assert.ok(current.some(t => t.name === expected.name && t.date === expected.date), `Missing imported trick: ${id}, ${expected.name}`);
-    }
+test("the editable trick files use valid formats", async () => {
+  // Names, dates, and entries can change as people edit their lists.
+  for (const { id } of skaters) {
+    const source = `data/${id}.txt`;
+    const text = await readFile(new URL(`../${source}`, import.meta.url), "utf8");
+    assert.doesNotThrow(() => parseTricks(text, source));
   }
 });
 

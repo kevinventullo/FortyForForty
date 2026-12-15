@@ -60,7 +60,7 @@ node --check assets/app.mjs
 node --check assets/video.mjs
 ```
 
-The tests cover section editing, moving unfinished tricks to landed, date and video filename validation, sorting, time-zone-safe dates, and preservation of the initial imported tricks. No npm install is needed.
+The tests cover section editing, moving unfinished tricks to landed, date and video filename validation, sorting, time-zone-safe dates, and validation of the current trick files. No npm install is needed.
 
 ## Run locally
 
