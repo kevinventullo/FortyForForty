@@ -9,6 +9,8 @@ async function renderTricks() {
   const person = document.body.dataset.person;
   try {
     const tricks = sortTricks(await loadTricks(person));
+    const completedCount = tricks.filter(trick => trick.date !== null).length;
+    document.querySelector("[data-trick-count]").textContent = ` (${completedCount}/40)`;
     region.replaceChildren();
     if (!tricks.length) {
       const message = document.createElement("p");
