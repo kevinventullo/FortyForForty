@@ -2,6 +2,7 @@
 # Not Yet Done: Trick name only
 
 [Landed]
+Nollie Bs Flip | 2026-12-14 | AT Nollie Bs Flip.mp4
 Nollie Tre Flip | 2026-12-09 | AT Nollie Tre Slomo.mp4
 Switch Flip | 2026-11-28 | AT Switch Flips.mp4
 Switch Fs Flip | 2026-11-28 | AT Switch Fs Flip.mp4
@@ -34,7 +35,6 @@ Tre Flip
 Popped backside bigspin
 Popped Nollie bs bigspin
 Popped Nollie fs bigspin
-Nollie Bs Flip
 Nollie Fs Flip
 Nollie Bs Heel
 Nollie Fs Heel
