@@ -2,8 +2,12 @@
 # Not Yet Done: Trick name only
 
 [Landed]
+Fakie Tre Flip | 2026-12-19 | AT Fakie Tre.mp4
+Nollie Heel | 2026-12-19 | AT Nollie Heel.mp4
+Nollie Tre Flip | 2026-12-19 | AT Nollie Tre 2026-12-19.mp4
+Nollie Flip | 2026-12-19 | AT Nollie Flip 2026-12-19.mp4
+Kickflip | 2026-12-19 | AT Kickflips 2026-12-19.mp4
 Nollie Bs Flip | 2026-12-14 | AT Nollie Bs Flip.mp4
-Nollie Tre Flip | 2026-12-09 | AT Nollie Tre Slomo.mp4
 Switch Flip | 2026-11-28 | AT Switch Flips.mp4
 Switch Fs Flip | 2026-11-28 | AT Switch Fs Flip.mp4
 Half Cab Flip | 2026-11-14 | AT Half Cab Flip Edited.mp4
@@ -11,9 +15,7 @@ Fakie Flip | 2026-11-14 | AT Fakie Flip Slomo.mp4
 Nollie Varial Kickflip | 2026-11-14 | AT Nollie Varial Flip Edited.mp4
 No Comply Bigspin Heel | 2026-11-10 | AT No Comply Bigspin Heel.mp4
 Heelflip | 2026-10-10 | AT Heelflip.mp4
-Kickflip | 2026-10-10 | AT Kickflip Edited.mp4
 Nollie Bs Bigspin | 2026-10-10 | AT Nollie Bs Bigspin.mp4
-Nollie Flip | 2026-10-10 | AT Nollie Flip.mp4
 Switch Heel | 2026-10-10 | AT Switch Heel.mp4
 
 [Not Yet Done]
@@ -26,7 +28,6 @@ Nollie 360 Shove
 Nollie Bs 360 shove
 Fakie Varial Flip
 Fakie Heelflip
-Nollie Heelflip
 Switch Pop Shove It
 Switch Fs Pop Shove It
 Switch Bs Flip
@@ -38,7 +39,6 @@ Popped Nollie fs bigspin
 Nollie Fs Flip
 Nollie Bs Heel
 Nollie Fs Heel
-Fakie Tre Flip
 Fakie Bigspin Flip
 Fakie Fs Flip
 Varial Heelflip
@@ -47,8 +47,9 @@ Switch Varial Flip
 Switch Hardflip
 Switch Tre Flip
 Switch Inward Heel
-Nollie varial heel
-Nollie hardflip
-Nollie inward heel
-Nollie laser
-Nollie double flip
+Nollie Varial Heel
+Nollie Hardflip
+Nollie Inward Heel
+Nollie Laser
+Nollie Double Flip
+Fakie Double Flip
