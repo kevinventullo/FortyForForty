@@ -5,6 +5,8 @@
 # When landed, move the trick to [Landed] and add its date.
 
 [Landed]
+Half Cab Heel | 2026-12-25 | EL Half Cab Heel.mp4
+Bs 180 | 2026-12-25 | EL Back 180s.mp4
 Ollie | 2026-11-24 | EL Ollie.mp4
 Kickflip | 2026-11-24 | EL Kickflip.mp4
 Heelflip | 2026-11-24 | EL Heelflip.mp4
@@ -17,7 +19,6 @@ No Comply Pole Jam Grind | 2026-11-24 | EL No Comply Jam.mp4
 Fs 5-0 180 | 2026-11-24 | EL 5-0 180.mp4
 
 [Not Yet Done]
-Half Cab Heel 
 Nollie Bs 360
 Cab
 Impossible
