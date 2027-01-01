@@ -5,15 +5,6 @@
 # When landed, move the trick to [Landed] and add its date.
 
 [Landed]
-Nose Manual Bs Shove | 2027-01-01 | EL Nose Manual Bs Shove.mp4
-Nollie Tre Flip | 2027-01-01 | EL Nollie Tre.mp4‎
-Nollie Flip | 2027-01-01 | EL Nollie Flip.mp4
-Nollie Casper Flip | 2027-01-01 | EL Nollie Casper Flip.mp4
-No Comply Varial Heel | 2027-01-01 | EL No Comply Varial Heel.mp4
-Fs Pop Shove | 2027-01-01 | EL FS Pop Shove.mp4‎
-Fs 180 | 2027-01-01 | EL FS 180.mp4
-Boardslide | 2027-01-01 | EL Boardslide.mp4
-Manual | 2027-01-01 | EL Manual.mp4
 Half Cab Heel | 2026-12-25 | EL Half Cab Heel.mp4
 Bs 180 | 2026-12-25 | EL Back 180s.mp4
 Ollie | 2026-11-24 | EL Ollie.mp4
