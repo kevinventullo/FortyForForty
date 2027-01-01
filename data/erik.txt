@@ -5,6 +5,7 @@
 # When landed, move the trick to [Landed] and add its date.
 
 [Landed]
+Fs Pop Shove | 2027-01-01 | EL FS Pop Shove.mp4‎
 Nose Manual Bs Shove | 2027-01-01 | EL Nose Manual Bs Shove.mp4
 Nollie Tre Flip | 2027-01-01 | EL Nollie Tre.mp4
 Nollie Flip | 2027-01-01 | EL Nollie Flip.mp4
