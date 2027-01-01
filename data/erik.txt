@@ -5,6 +5,9 @@
 # When landed, move the trick to [Landed] and add its date.
 
 [Landed]
+Fs 180 | 2027-01-01 | EL FS 180.mp4
+Boardslide | 2027-01-01 | EL Boardslide.mp4
+Manual | 2027-01-01 | EL Manual.mp4
 Half Cab Heel | 2026-12-25 | EL Half Cab Heel.mp4
 Bs 180 | 2026-12-25 | EL Back 180s.mp4
 Ollie | 2026-11-24 | EL Ollie.mp4
