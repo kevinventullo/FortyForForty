@@ -5,8 +5,6 @@
 # When landed, move the trick to [Landed] and add its date.
 
 [Landed]
-Nollie Casper Flip | 2027-01-01 | EL Nollie Casper Flip.mp4
-No Comply Varial Heel | 2027-01-01 | EL No Comply Varial Heel.mp4
 Fs Pop Shove | 2027-01-01 | EL FS Pop Shove.mp4‎
 Fs 180 | 2027-01-01 | EL FS 180.mp4
 Boardslide | 2027-01-01 | EL Boardslide.mp4
